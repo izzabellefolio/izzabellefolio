@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Izza Belle 👋
 
-<!--
-**izzabellefolio/izzabellefolio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a self-taught learner from Philippines, working toward a career in **software development, cybersecurity, or game development**.
 
-Here are some ideas to get you started:
+## 🌱 Currently learning
+- CS50x (Harvard): C, C#
+- Godot and GDScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Projects
+- 🍜 **Ramen game** (Godot): a game I'm building and polishing *(link coming soon)*
+
+## 🎯 Goals for 2027
+- Finish CS50x
+- Ship small projects and publish my first game on itch.io
+
+## 📫 Reach me
+- LinkedIn: https://www.linkedin.com/in/izza-belle-53b928379/
+- Email: izzabelle.folio@gmail.com
